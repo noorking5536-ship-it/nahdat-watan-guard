@@ -1,0 +1,14 @@
+name = "ingfhbrs"
+main = "worker.py"
+compatibility_date = "2026-12-18"
+compatibility_flags = ["python_workers"]
+workers_dev = true
+
+[vars]
+TIKTOK_USERNAME = "irak10i"
+
+[triggers]
+crons = ["*/15 * * * *"]
+
+[observability]
+enabled = true
