@@ -12,3 +12,6 @@ crons = ["*/15 * * * *"]
 
 [observability]
 enabled = true
+[assets]
+directory = "./public"
+run_worker_first = false
